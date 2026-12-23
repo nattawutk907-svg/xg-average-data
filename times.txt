@@ -1,5 +1,5 @@
 # Confirmed kick-offs and matches openfootball lacks. league|round|local date time at venue league|home|away (names as in teams.txt)
-# epl uses UK time, the others Central European time. A line replaces the openfootball date of the same pairing.
+# epl and championship use UK time, the others Central European time. A line replaces the openfootball date of the same pairing.
 bundesliga|15|2027-01-08 20:30|Borussia Dortmund|Mainz 05
 bundesliga|15|2027-01-09 15:30|Köln|Freiburg
 bundesliga|15|2027-01-09 15:30|Eintracht Frankfurt|Schalke 04

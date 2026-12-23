@@ -9,4 +9,4 @@
 โปรแกรมแข่ง (`fx`): รัน `python3 fixtures.py` ดึงจาก [openfootball](https://github.com/openfootball/football.json) (สาธารณสมบัติ) รวมกับวันเวลาที่ยืนยันแล้วและโปรแกรมแชมเปี้ยนส์ลีกใน `times.txt` รูปแบบ `[นัดที่, เวลา UTC หรือวันที่, เหย้า, เยือน]`
 เวลาอัปเดตที่แอปแสดงคือ `updated` (UTC) ซึ่ง `fixtures.py` เขียนให้ทุกครั้งที่รัน
 
-แชมเปี้ยนส์ลีก: รัน `python3 ucl.py` ใช้ตาราง xG ของ [FotMob](https://www.fotmob.com/leagues/42/table/champions-league) เฉพาะลีกเฟส ไม่ใช้ `teams.txt`
+แชมเปี้ยนส์ลีกและแชมเปี้ยนชิพอังกฤษ: รัน `python3 fotmob.py` ใช้ตาราง xG ของ [FotMob](https://www.fotmob.com/leagues/42/table/champions-league) (แชมเปี้ยนส์ลีกเฉพาะลีกเฟส) ไม่ใช้ `teams.txt`
