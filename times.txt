@@ -1,0 +1,50 @@
+# Confirmed kick-offs and matches openfootball lacks. league|round|local date time at venue league|home|away (names as in teams.txt)
+# epl uses UK time, the others Central European time. A line replaces the openfootball date of the same pairing.
+bundesliga|15|2027-01-08 20:30|Borussia Dortmund|Mainz 05
+bundesliga|15|2027-01-09 15:30|Köln|Freiburg
+bundesliga|15|2027-01-09 15:30|Eintracht Frankfurt|Schalke 04
+bundesliga|15|2027-01-09 15:30|Paderborn|RB Leipzig
+bundesliga|15|2027-01-09 18:30|Mönchengladbach|Bayern München
+seriea|17|2027-01-03 12:30|Inter|Sassuolo
+seriea|17|2027-01-03 15:00|Udinese|Atalanta
+seriea|17|2027-01-03 15:00|Como|Lecce
+seriea|17|2027-01-03 18:00|Parma|Napoli
+seriea|17|2027-01-03 20:45|Bologna|Juventus
+laliga|18|2027-01-02 16:15|Levante|Valencia
+laliga|18|2027-01-03 16:15|Real Madrid|Getafe
+ucl|7|2027-01-19 18:45|Bodø/Glimt|Atlético Madrid
+ucl|7|2027-01-19 18:45|Galatasaray|Feyenoord
+ucl|7|2027-01-19 21:00|AEK Athens|Roma
+ucl|7|2027-01-19 21:00|Aston Villa|Borussia Dortmund
+ucl|7|2027-01-19 21:00|Inter|Liverpool
+ucl|7|2027-01-19 21:00|Porto|Slavia Praha
+ucl|7|2027-01-19 21:00|Lille|Slovan Bratislava
+ucl|7|2027-01-19 21:00|Real Madrid|LASK
+ucl|7|2027-01-19 21:00|VfB Stuttgart|Club Brugge
+ucl|7|2027-01-20 18:45|Fenerbahçe|Villarreal
+ucl|7|2027-01-20 18:45|Sabah|Napoli
+ucl|7|2027-01-20 21:00|Como|Paris Saint-Germain
+ucl|7|2027-01-20 21:00|Manchester United|Bayern München
+ucl|7|2027-01-20 21:00|RB Leipzig|Shakhtar Donetsk
+ucl|7|2027-01-20 21:00|Lens|Manchester City
+ucl|7|2027-01-20 21:00|Real Betis|Arsenal
+ucl|7|2027-01-20 21:00|Sporting CP|Barcelona
+ucl|7|2027-01-20 21:00|Viking|PSV
+ucl|8|2027-01-27 21:00|Arsenal|Sabah
+ucl|8|2027-01-27 21:00|Roma|Lille
+ucl|8|2027-01-27 21:00|Atlético Madrid|Fenerbahçe
+ucl|8|2027-01-27 21:00|Borussia Dortmund|AEK Athens
+ucl|8|2027-01-27 21:00|Club Brugge|Bodø/Glimt
+ucl|8|2027-01-27 21:00|Bayern München|Real Betis
+ucl|8|2027-01-27 21:00|Barcelona|Como
+ucl|8|2027-01-27 21:00|Shakhtar Donetsk|Real Madrid
+ucl|8|2027-01-27 21:00|Feyenoord|RB Leipzig
+ucl|8|2027-01-27 21:00|LASK|Porto
+ucl|8|2027-01-27 21:00|Liverpool|Lens
+ucl|8|2027-01-27 21:00|Manchester City|Sporting CP
+ucl|8|2027-01-27 21:00|Paris Saint-Germain|Galatasaray
+ucl|8|2027-01-27 21:00|PSV|VfB Stuttgart
+ucl|8|2027-01-27 21:00|Slavia Praha|Aston Villa
+ucl|8|2027-01-27 21:00|Napoli|Viking
+ucl|8|2027-01-27 21:00|Villarreal|Manchester United
+ucl|8|2027-01-27 21:00|Slovan Bratislava|Inter

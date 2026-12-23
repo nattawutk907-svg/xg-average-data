@@ -5,3 +5,5 @@
 `x` xG ต่อนัด, `g` ประตูต่อนัด, `m` นัดที่แข่งแล้ว, `of` นัดทั้งหมด, `at` วันที่อัปเดต
 
 รายทีมอยู่ใน `teams.txt` แล้วรัน `python3 build.py D/M/YYYY` เพื่อรวมเข้า `data.json` (`xgf` / `xga` คือยอดรวม, `mp` จำนวนนัด)
+
+โปรแกรมแข่ง (`fx`): รัน `python3 fixtures.py` ดึงจาก [openfootball](https://github.com/openfootball/football.json) (สาธารณสมบัติ) รวมกับวันเวลาที่ยืนยันแล้วและโปรแกรมแชมเปี้ยนส์ลีกใน `times.txt` รูปแบบ `[นัดที่, เวลา UTC หรือวันที่, เหย้า, เยือน]`
