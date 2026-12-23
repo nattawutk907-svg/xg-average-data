@@ -46,4 +46,5 @@ for k, lg in d['leagues'].items():
     print(k, len(lg['fx']), 'round', first, [f"{h}-{a} {per[h] + per[a]:.2f}" for r, _, h, a in lg['fx'] if r == first and per[h] and per[a] and per[h] + per[a] >= need], 'of', sum(g[0] == first for g in lg['fx']), 'need %.2f' % need)
     if k == 'ucl' and lg['fx']:
         for r in {g[0] for g in lg['fx']}: assert len({n for g in lg['fx'] if g[0] == r for n in g[2:]}) == 36, r
+d['updated'] = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%MZ')  # the time the app shows as last update
 json.dump(d, open('data.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
