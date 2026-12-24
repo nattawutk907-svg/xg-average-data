@@ -3,7 +3,7 @@ Sources: openfootball/football.json (public domain) plus times.txt. Usage: pytho
 import json, urllib.request
 from datetime import datetime, date, timedelta, timezone
 from zoneinfo import ZoneInfo
-SRC = dict(epl='en.1', championship='en.2', bundesliga='de.1', seriea='it.1', laliga='es.1')
+SRC = dict(epl='en.1', bundesliga='de.1', seriea='it.1', laliga='es.1')
 NAMES = {  # openfootball name -> teams.txt name, where dropping FC/AFC is not enough
  'AFC Bournemouth': 'AFC Bournemouth', '1. FC Köln': 'Köln', '1. FC Union Berlin': 'Union Berlin', '1. FSV Mainz 05': 'Mainz 05',
  'Bayer 04 Leverkusen': 'Bayer Leverkusen', 'Borussia Mönchengladbach': 'Mönchengladbach', 'SC Freiburg': 'Freiburg', 'SC Paderborn 07': 'Paderborn',
@@ -18,7 +18,7 @@ NAMES = {  # openfootball name -> teams.txt name, where dropping FC/AFC is not e
 clean = lambda n: NAMES.get(n) or n.removeprefix('FC ').removesuffix(' AFC').removesuffix(' FC')
 def utc(k, day, time):
     if not time: return day
-    z = ZoneInfo('Europe/London' if k in ('epl', 'championship') else 'Europe/Berlin')
+    z = ZoneInfo('Europe/London' if k == 'epl' else 'Europe/Berlin')
     return datetime.fromisoformat(f'{day}T{time}').replace(tzinfo=z).astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%MZ')
 fixed = {}
 for line in open('times.txt', encoding='utf-8'):
@@ -41,7 +41,7 @@ for k, lg in d['leagues'].items():
     missing = {n for g in games.values() for n in g[2:]} - known
     assert not missing, (k, missing)
     lg['fx'] = sorted((g for g in games.values() if g[1] >= since), key=lambda g: (g[1], g[2]))
-    need = lg['x'] * 1.08; per = {t['n']: (t['xgf'] + t['xga']) / 2 / t['mp'] if t['xgf'] and t['xga'] else None for t in lg['teams']}  # same rule as the app
+    need = lg['x'] * .92; per = {t['n']: (t['xgf'] + t['xga']) / 2 / t['mp'] if t['xgf'] and t['xga'] else None for t in lg['teams']}  # same rule as the app
     first = lg['fx'][0][0] if lg['fx'] else None
     print(k, len(lg['fx']), 'round', first, [f"{h}-{a} {per[h] + per[a]:.2f}" for r, _, h, a in lg['fx'] if r == first and per[h] and per[a] and per[h] + per[a] >= need], 'of', sum(g[0] == first for g in lg['fx']), 'need %.2f' % need)
     if k == 'ucl' and lg['fx']:
