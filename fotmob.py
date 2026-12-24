@@ -1,11 +1,15 @@
-"""Champions League (league phase only, no qualifiers), from FotMob's public table page.
+"""League averages and team rows for all five competitions (Champions League: league phase only), from FotMob's public table pages.
 Usage: python3 fotmob.py [id ...]. Writes leagues.<id> in data.json; a league whose page is incomplete or does not add up is left alone."""
 import json, re, sys, urllib.request
 from datetime import datetime
 from zoneinfo import ZoneInfo
-NAMES = {'Slavia Prague': 'Slavia Praha', 'PSV Eindhoven': 'PSV', 'FC Porto': 'Porto', 'Sabah FK': 'Sabah'}
+NAMES = {'Slavia Prague': 'Slavia Praha', 'PSV Eindhoven': 'PSV', 'FC Porto': 'Porto', 'Sabah FK': 'Sabah', 'Borussia Mönchengladbach': 'Mönchengladbach', '1. FC Köln': 'Köln',
+         'Milan': 'AC Milan', 'Deportivo Alavés': 'Alavés', 'Deportivo A Coruña': 'Deportivo La Coruña', 'Celta Vigo': 'Celta de Vigo'}
 #         page, teams, matches per team, note
-LEAGUES = dict(ucl=('42/table/champions-league', 36, 8, 'เฉพาะลีกเฟส ไม่รวมรอบคัดเลือก'))
+LEAGUES = dict(
+    epl=('47/table/premier-league', 20, 38, ''), bundesliga=('54/table/bundesliga', 18, 34, ''),
+    seriea=('55/table/serie', 20, 38, ''), laliga=('87/table/laliga', 20, 38, ''),
+    ucl=('42/table/champions-league', 36, 8, 'เฉพาะลีกเฟส ไม่รวมรอบคัดเลือก'))
 now = datetime.now(ZoneInfo('Asia/Bangkok')); at = f'{now.day}/{now.month}/{now.year}'
 d = json.load(open('data.json', encoding='utf-8')); failed = 0
 for k in sys.argv[1:] or LEAGUES:

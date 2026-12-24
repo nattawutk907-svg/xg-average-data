@@ -4,7 +4,7 @@ import json, urllib.request
 from datetime import datetime, date, timedelta, timezone
 from zoneinfo import ZoneInfo
 SRC = dict(epl='en.1', bundesliga='de.1', seriea='it.1', laliga='es.1')
-NAMES = {  # openfootball name -> teams.txt name, where dropping FC/AFC is not enough
+NAMES = {  # openfootball name -> team name in data.json, where dropping FC/AFC is not enough
  'AFC Bournemouth': 'AFC Bournemouth', '1. FC Köln': 'Köln', '1. FC Union Berlin': 'Union Berlin', '1. FSV Mainz 05': 'Mainz 05',
  'Bayer 04 Leverkusen': 'Bayer Leverkusen', 'Borussia Mönchengladbach': 'Mönchengladbach', 'SC Freiburg': 'Freiburg', 'SC Paderborn 07': 'Paderborn',
  'SV 07 Elversberg': 'Elversberg', 'SV Werder Bremen': 'Werder Bremen', 'TSG 1899 Hoffenheim': 'Hoffenheim',
