@@ -1,14 +1,99 @@
 # Confirmed kick-offs . league|round|local date time at venue league|home|away (names as in data.json)
 # epl uses UK time, the others Central European time. A line replaces the openfootball date of the same pairing.
+epl|20|2027-01-05 19:30|Arsenal|Brentford
+epl|20|2027-01-05 19:30|Brighton & Hove Albion|AFC Bournemouth
+epl|20|2027-01-05 19:30|Everton|Aston Villa
+epl|20|2027-01-05 19:30|Nottingham Forest|Hull City
+epl|20|2027-01-05 20:15|Sunderland|Liverpool
+epl|20|2027-01-06 19:30|Crystal Palace|Chelsea
+epl|20|2027-01-06 19:30|Fulham|Tottenham Hotspur
+epl|20|2027-01-06 19:30|Ipswich Town|Coventry City
+epl|20|2027-01-06 20:15|Leeds United|Manchester City
+epl|20|2027-01-07 20:00|Manchester United|Newcastle United
+epl|21|2027-01-16 12:30|Coventry City|Everton
+epl|21|2027-01-16 15:00|Chelsea|Sunderland
+epl|21|2027-01-16 15:00|Hull City|Arsenal
+epl|21|2027-01-16 15:00|Liverpool|Crystal Palace
+epl|21|2027-01-16 15:00|Manchester City|Nottingham Forest
+epl|21|2027-01-16 15:00|Newcastle United|Fulham
+epl|21|2027-01-16 17:30|Aston Villa|Manchester United
+epl|21|2027-01-17 14:00|AFC Bournemouth|Ipswich Town
+epl|21|2027-01-17 16:30|Tottenham Hotspur|Leeds United
+epl|21|2027-01-18 20:00|Brentford|Brighton & Hove Albion
 bundesliga|15|2027-01-08 20:30|Borussia Dortmund|Mainz 05
-bundesliga|15|2027-01-09 15:30|Köln|Freiburg
 bundesliga|15|2027-01-09 15:30|Eintracht Frankfurt|Schalke 04
+bundesliga|15|2027-01-09 15:30|Hoffenheim|Elversberg
+bundesliga|15|2027-01-09 15:30|Köln|Freiburg
 bundesliga|15|2027-01-09 15:30|Paderborn|RB Leipzig
+bundesliga|15|2027-01-09 15:30|VfB Stuttgart|Augsburg
 bundesliga|15|2027-01-09 18:30|Mönchengladbach|Bayern München
+bundesliga|15|2027-01-10 15:30|Werder Bremen|Union Berlin
+bundesliga|15|2027-01-10 17:30|Hamburger SV|Bayer Leverkusen
+bundesliga|16|2027-01-12 18:30|RB Leipzig|VfB Stuttgart
+bundesliga|16|2027-01-12 20:30|Augsburg|Mönchengladbach
+bundesliga|16|2027-01-12 20:30|Köln|Borussia Dortmund
+bundesliga|16|2027-01-12 20:30|Mainz 05|Hoffenheim
+bundesliga|16|2027-01-13 18:30|Elversberg|Eintracht Frankfurt
+bundesliga|16|2027-01-13 20:30|Bayern München|Bayer Leverkusen
+bundesliga|16|2027-01-13 20:30|Freiburg|Hamburger SV
+bundesliga|16|2027-01-13 20:30|Union Berlin|Paderborn
+bundesliga|16|2027-01-14 20:30|Schalke 04|Werder Bremen
+bundesliga|17|2027-01-15 20:30|VfB Stuttgart|Mainz 05
+bundesliga|17|2027-01-16 15:30|Borussia Dortmund|Freiburg
+bundesliga|17|2027-01-16 15:30|Hamburger SV|Augsburg
+bundesliga|17|2027-01-16 15:30|Hoffenheim|RB Leipzig
+bundesliga|17|2027-01-16 15:30|Mönchengladbach|Union Berlin
+bundesliga|17|2027-01-16 15:30|Paderborn|Köln
+bundesliga|17|2027-01-16 18:30|Eintracht Frankfurt|Bayern München
+bundesliga|17|2027-01-17 15:30|Werder Bremen|Elversberg
+bundesliga|17|2027-01-17 17:30|Bayer Leverkusen|Schalke 04
+seriea|17|2027-01-02 12:30|Cagliari|Genoa
+seriea|17|2027-01-02 15:00|Fiorentina|Lazio
+seriea|17|2027-01-02 15:00|Torino|Venezia
+seriea|17|2027-01-02 18:00|Roma|Frosinone
+seriea|17|2027-01-02 20:45|Monza|AC Milan
 seriea|17|2027-01-03 12:30|Inter|Sassuolo
-seriea|17|2027-01-03 15:00|Udinese|Atalanta
 seriea|17|2027-01-03 15:00|Como|Lecce
+seriea|17|2027-01-03 15:00|Udinese|Atalanta
 seriea|17|2027-01-03 18:00|Parma|Napoli
 seriea|17|2027-01-03 20:45|Bologna|Juventus
+seriea|18|2027-01-05 18:30|Genoa|Monza
+seriea|18|2027-01-05 18:30|Venezia|Roma
+seriea|18|2027-01-05 20:45|AC Milan|Fiorentina
+seriea|18|2027-01-06 12:30|Juventus|Torino
+seriea|18|2027-01-06 15:00|Frosinone|Bologna
+seriea|18|2027-01-06 15:00|Lecce|Parma
+seriea|18|2027-01-06 18:00|Atalanta|Como
+seriea|18|2027-01-06 20:45|Lazio|Inter
+seriea|18|2027-01-07 18:30|Sassuolo|Udinese
+seriea|18|2027-01-07 20:45|Napoli|Cagliari
+seriea|19|2027-01-09 15:00|Monza|Frosinone
+seriea|19|2027-01-09 18:00|Roma|AC Milan
+seriea|19|2027-01-09 20:45|Bologna|Genoa
+seriea|19|2027-01-10 12:30|Como|Lazio
+seriea|19|2027-01-10 15:00|Fiorentina|Lecce
+seriea|19|2027-01-10 15:00|Parma|Venezia
+seriea|19|2027-01-10 18:00|Torino|Atalanta
+seriea|19|2027-01-10 20:45|Inter|Juventus
+seriea|19|2027-01-11 18:30|Cagliari|Sassuolo
+seriea|19|2027-01-11 20:45|Udinese|Napoli
+laliga|18|2027-01-02 14:00|Rayo Vallecano|Atlético Madrid
 laliga|18|2027-01-02 16:15|Levante|Valencia
+laliga|18|2027-01-02 18:30|Real Sociedad|Osasuna
+laliga|18|2027-01-02 21:00|Espanyol|Barcelona
+laliga|18|2027-01-03 14:00|Villarreal|Sevilla
 laliga|18|2027-01-03 16:15|Real Madrid|Getafe
+laliga|18|2027-01-03 18:30|Málaga|Elche
+laliga|18|2027-01-03 18:30|Racing Santander|Athletic Club
+laliga|18|2027-01-03 21:00|Celta de Vigo|Deportivo La Coruña
+laliga|18|2027-01-04 21:00|Real Betis|Alavés
+laliga|19|2027-01-08 21:00|Elche|Getafe
+laliga|19|2027-01-09 14:00|Atlético Madrid|Racing Santander
+laliga|19|2027-01-09 16:15|Deportivo La Coruña|Rayo Vallecano
+laliga|19|2027-01-09 21:00|Real Madrid|Levante
+laliga|19|2027-01-10 14:00|Alavés|Real Sociedad
+laliga|19|2027-01-10 16:15|Espanyol|Real Betis
+laliga|19|2027-01-10 16:15|Valencia|Málaga
+laliga|19|2027-01-10 18:30|Athletic Club|Villarreal
+laliga|19|2027-01-10 21:00|Osasuna|Barcelona
+laliga|19|2027-01-11 21:00|Sevilla|Celta de Vigo
