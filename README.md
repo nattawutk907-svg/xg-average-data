@@ -8,3 +8,5 @@
 
 โปรแกรมแข่ง (`fx`): รัน `python3 fixtures.py` ดึงจาก [openfootball](https://github.com/openfootball/football.json) (สาธารณสมบัติ) รวมกับวันเวลาที่ยืนยันแล้วใน `times.txt` รูปแบบ `[นัดที่, เวลา UTC หรือวันที่, เหย้า, เยือน]`
 เวลาอัปเดตที่แอปแสดงคือ `updated` (UTC) ซึ่ง `fixtures.py` เขียนให้ทุกครั้งที่รัน
+
+อันดับ UEFA และถ้วยยุโรป: รัน `python3 uefa.py` สัปดาห์ละครั้ง เขียน `r` (อันดับสโมสรจาก [football-coefficient.eu](https://www.football-coefficient.eu/coefficient/)) และ `c` (UCL / UEL / UCO จาก FotMob) ลงในแถวของแต่ละทีม

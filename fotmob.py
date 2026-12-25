@@ -23,10 +23,12 @@ for k in sys.argv[1:] or LEAGUES:
         names = {t['n'] for t in ts}; old = {t['n'] for t in lg.get('teams', [])} or names
         assert len(ts) == size and names == old, names ^ old
         assert all(0 < t['mp'] <= games for t in ts)
+        euro = {t['n']: {a: t[a] for a in 'rc' if a in t} for t in lg.get('teams', [])}  # written by uefa.py
         F, A = sum(t['xgf'] for t in ts), sum(t['xga'] for t in ts); m = sum(t['mp'] for t in ts) / 2
         goals = sum(int(r['scoresStr'].split('-')[0]) for r in rows)
         assert m == int(m) and m >= lg.get('m', 0) and abs(F - A) / A < .01, (m, F, A)
         lg.update(x=round(F / m, 3), g=round(goals / m, 2), m=int(m), of=size * games // 2, at=at, src='FotMob', teams=sorted(ts, key=lambda t: -t['xgf'] / t['mp']), tat=at)
+        for t in lg['teams']: t.update(euro.get(t['n'], {}))
         if note: lg['note'] = note
         d['leagues'][k] = lg
         print(k, {a: b for a, b in lg.items() if a not in ('teams', 'fx')}, 'xG %.2f xGA %.2f' % (F, A))
