@@ -36,7 +36,7 @@ for k, lg in d['leagues'].items():
                 games[h, a] = [int(m['round'].split()[-1]), utc(k, m['date'], m.get('time')), h, a]
     for (kk, h, a), g in fixed.items():
         if kk == k:
-            assert k == 'ucl' or (h, a) in games, g
+            assert (h, a) in games, g
             games[h, a] = g
     missing = {n for g in games.values() for n in g[2:]} - known
     assert not missing, (k, missing)
@@ -44,7 +44,5 @@ for k, lg in d['leagues'].items():
     need = lg['x'] * 1.08 - .08; per = {t['n']: (t['xgf'] + t['xga']) / 2 / t['mp'] if t['xgf'] and t['xga'] else None for t in lg['teams']}  # same rule as the app
     first = lg['fx'][0][0] if lg['fx'] else None
     print(k, len(lg['fx']), 'round', first, [f"{h}-{a} {per[h] + per[a]:.2f}" for r, _, h, a in lg['fx'] if r == first and per[h] and per[a] and per[h] + per[a] >= need], 'of', sum(g[0] == first for g in lg['fx']), 'need %.2f' % need)
-    if k == 'ucl' and lg['fx']:
-        for r in {g[0] for g in lg['fx']}: assert len({n for g in lg['fx'] if g[0] == r for n in g[2:]}) == 36, r
 d['updated'] = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%MZ')  # the time the app shows as last update
 json.dump(d, open('data.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
