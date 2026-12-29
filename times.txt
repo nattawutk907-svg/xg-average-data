@@ -20,6 +20,26 @@ epl|21|2027-01-16 17:30|Aston Villa|Manchester United
 epl|21|2027-01-17 14:00|AFC Bournemouth|Ipswich Town
 epl|21|2027-01-17 16:30|Tottenham Hotspur|Leeds United
 epl|21|2027-01-18 20:00|Brentford|Brighton & Hove Albion
+epl|22|2027-01-23 15:00|Fulham|Aston Villa
+epl|22|2027-01-23 15:00|Ipswich Town|Hull City
+epl|22|2027-01-23 17:30|Arsenal|Newcastle United
+epl|22|2027-01-23 20:00|Brighton & Hove Albion|Manchester City
+epl|22|2027-01-24 14:00|Crystal Palace|Tottenham Hotspur
+epl|22|2027-01-24 14:00|Everton|Brentford
+epl|22|2027-01-24 14:00|Nottingham Forest|AFC Bournemouth
+epl|22|2027-01-24 14:00|Sunderland|Coventry City
+epl|22|2027-01-24 16:30|Manchester United|Liverpool
+epl|22|2027-01-25 20:00|Leeds United|Chelsea
+epl|23|2027-01-30 12:30|Liverpool|Everton
+epl|23|2027-01-30 15:00|Aston Villa|Ipswich Town
+epl|23|2027-01-30 15:00|Newcastle United|Brighton & Hove Albion
+epl|23|2027-01-30 17:30|Chelsea|Nottingham Forest
+epl|23|2027-01-31 14:00|AFC Bournemouth|Fulham
+epl|23|2027-01-31 14:00|Coventry City|Leeds United
+epl|23|2027-01-31 14:00|Hull City|Crystal Palace
+epl|23|2027-01-31 14:00|Tottenham Hotspur|Sunderland
+epl|23|2027-01-31 16:30|Manchester City|Arsenal
+epl|23|2027-02-01 20:00|Brentford|Manchester United
 bundesliga|15|2027-01-08 20:30|Borussia Dortmund|Mainz 05
 bundesliga|15|2027-01-09 15:30|Eintracht Frankfurt|Schalke 04
 bundesliga|15|2027-01-09 15:30|Hoffenheim|Elversberg
@@ -47,6 +67,24 @@ bundesliga|17|2027-01-16 15:30|Paderborn|Köln
 bundesliga|17|2027-01-16 18:30|Eintracht Frankfurt|Bayern München
 bundesliga|17|2027-01-17 15:30|Werder Bremen|Elversberg
 bundesliga|17|2027-01-17 17:30|Bayer Leverkusen|Schalke 04
+bundesliga|18|2027-01-22 20:30|Werder Bremen|Freiburg
+bundesliga|18|2027-01-23 15:30|Mönchengladbach|RB Leipzig
+bundesliga|18|2027-01-23 15:30|Paderborn|Mainz 05
+bundesliga|18|2027-01-23 15:30|Schalke 04|Augsburg
+bundesliga|18|2027-01-23 15:30|VfB Stuttgart|Bayern München
+bundesliga|18|2027-01-23 18:30|Hamburger SV|Borussia Dortmund
+bundesliga|18|2027-01-24 15:30|Eintracht Frankfurt|Union Berlin
+bundesliga|18|2027-01-24 17:30|Bayer Leverkusen|Elversberg
+bundesliga|18|2027-01-24 19:30|Hoffenheim|Köln
+bundesliga|19|2027-01-29 20:30|Augsburg|Eintracht Frankfurt
+bundesliga|19|2027-01-30 15:30|Elversberg|Mönchengladbach
+bundesliga|19|2027-01-30 15:30|Freiburg|Paderborn
+bundesliga|19|2027-01-30 15:30|Mainz 05|Hamburger SV
+bundesliga|19|2027-01-30 15:30|RB Leipzig|Werder Bremen
+bundesliga|19|2027-01-30 18:30|Bayern München|Schalke 04
+bundesliga|19|2027-01-31 15:30|Union Berlin|Bayer Leverkusen
+bundesliga|19|2027-01-31 17:30|Borussia Dortmund|Hoffenheim
+bundesliga|19|2027-01-31 19:30|Köln|VfB Stuttgart
 seriea|17|2027-01-02 12:30|Cagliari|Genoa
 seriea|17|2027-01-02 15:00|Fiorentina|Lazio
 seriea|17|2027-01-02 15:00|Torino|Venezia
@@ -77,6 +115,26 @@ seriea|19|2027-01-10 18:00|Torino|Atalanta
 seriea|19|2027-01-10 20:45|Inter|Juventus
 seriea|19|2027-01-11 18:30|Cagliari|Sassuolo
 seriea|19|2027-01-11 20:45|Udinese|Napoli
+seriea|20|2027-01-15 18:30|Parma|Inter
+seriea|20|2027-01-15 20:45|Atalanta|Roma
+seriea|20|2027-01-16 15:00|Cagliari|Como
+seriea|20|2027-01-16 18:00|Lazio|Bologna
+seriea|20|2027-01-16 20:45|Napoli|Fiorentina
+seriea|20|2027-01-17 12:30|Lecce|Udinese
+seriea|20|2027-01-17 15:00|Sassuolo|Monza
+seriea|20|2027-01-17 18:00|AC Milan|Torino
+seriea|20|2027-01-17 20:45|Juventus|Genoa
+seriea|20|2027-01-18 20:45|Venezia|Frosinone
+seriea|21|2027-01-22 20:45|Bologna|Atalanta
+seriea|21|2027-01-23 15:00|Fiorentina|Sassuolo
+seriea|21|2027-01-23 15:00|Lecce|Torino
+seriea|21|2027-01-23 18:00|Inter|Venezia
+seriea|21|2027-01-23 20:45|Roma|Udinese
+seriea|21|2027-01-24 12:30|Genoa|Parma
+seriea|21|2027-01-24 15:00|Como|Napoli
+seriea|21|2027-01-24 18:00|Frosinone|AC Milan
+seriea|21|2027-01-24 20:45|Juventus|Cagliari
+seriea|21|2027-01-25 20:45|Monza|Lazio
 laliga|18|2027-01-02 14:00|Rayo Vallecano|Atlético Madrid
 laliga|18|2027-01-02 16:15|Levante|Valencia
 laliga|18|2027-01-02 18:30|Real Sociedad|Osasuna
