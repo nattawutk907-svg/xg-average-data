@@ -155,3 +155,70 @@ laliga|19|2027-01-10 16:15|Valencia|Málaga
 laliga|19|2027-01-10 18:30|Athletic Club|Villarreal
 laliga|19|2027-01-10 21:00|Osasuna|Barcelona
 laliga|19|2027-01-11 21:00|Sevilla|Celta de Vigo
+epl|24|2027-02-05 20:00|Leeds United|AFC Bournemouth
+epl|24|2027-02-06 12:30|Ipswich Town|Tottenham Hotspur
+epl|24|2027-02-06 15:00|Brighton & Hove Albion|Hull City
+epl|24|2027-02-06 15:00|Crystal Palace|Coventry City
+epl|24|2027-02-06 15:00|Nottingham Forest|Brentford
+epl|24|2027-02-06 15:00|Sunderland|Aston Villa
+epl|24|2027-02-06 17:30|Manchester United|Chelsea
+epl|24|2027-02-07 14:00|Everton|Newcastle United
+epl|24|2027-02-07 14:00|Fulham|Manchester City
+epl|24|2027-02-07 16:30|Arsenal|Liverpool
+epl|25|2027-02-09 19:30|Aston Villa|AFC Bournemouth
+epl|25|2027-02-09 19:30|Crystal Palace|Brentford
+epl|25|2027-02-09 19:30|Hull City|Sunderland
+epl|25|2027-02-09 20:15|Manchester United|Brighton & Hove Albion
+epl|25|2027-02-10 19:30|Coventry City|Liverpool
+epl|25|2027-02-10 19:30|Everton|Leeds United
+epl|25|2027-02-10 19:30|Fulham|Nottingham Forest
+epl|25|2027-02-10 19:30|Newcastle United|Chelsea
+epl|25|2027-02-10 20:15|Tottenham Hotspur|Manchester City
+epl|25|2027-02-11 20:00|Ipswich Town|Arsenal
+epl|26|2027-02-20 12:30|Arsenal|Fulham
+epl|26|2027-02-20 15:00|AFC Bournemouth|Crystal Palace
+epl|26|2027-02-20 15:00|Brentford|Coventry City
+epl|26|2027-02-20 15:00|Chelsea|Ipswich Town
+epl|26|2027-02-20 15:00|Leeds United|Aston Villa
+epl|26|2027-02-20 15:00|Sunderland|Everton
+epl|26|2027-02-20 17:30|Manchester City|Newcastle United
+epl|26|2027-02-21 14:00|Liverpool|Hull City
+epl|26|2027-02-21 16:30|Nottingham Forest|Manchester United
+epl|26|2027-02-22 20:00|Brighton & Hove Albion|Tottenham Hotspur
+bundesliga|20|2027-02-05 20:30|Werder Bremen|Köln
+bundesliga|20|2027-02-06 15:30|Bayer Leverkusen|Augsburg
+bundesliga|20|2027-02-06 15:30|Mönchengladbach|Freiburg
+bundesliga|20|2027-02-06 15:30|Eintracht Frankfurt|Mainz 05
+bundesliga|20|2027-02-06 15:30|Schalke 04|Union Berlin
+bundesliga|20|2027-02-06 15:30|VfB Stuttgart|Hoffenheim
+bundesliga|20|2027-02-06 18:30|Hamburger SV|RB Leipzig
+bundesliga|20|2027-02-07 15:30|Bayern München|Elversberg
+bundesliga|20|2027-02-07 17:30|Paderborn|Borussia Dortmund
+bundesliga|21|2027-02-12 20:30|Elversberg|Schalke 04
+bundesliga|21|2027-02-13 15:30|Borussia Dortmund|VfB Stuttgart
+bundesliga|21|2027-02-13 15:30|Hoffenheim|Paderborn
+bundesliga|21|2027-02-13 15:30|Mainz 05|Mönchengladbach
+bundesliga|21|2027-02-13 15:30|RB Leipzig|Bayer Leverkusen
+bundesliga|21|2027-02-13 15:30|Union Berlin|Bayern München
+bundesliga|21|2027-02-13 18:30|Köln|Hamburger SV
+bundesliga|21|2027-02-14 15:30|Augsburg|Werder Bremen
+bundesliga|21|2027-02-14 17:30|Freiburg|Eintracht Frankfurt
+bundesliga|22|2027-02-19 20:30|Schalke 04|Freiburg
+bundesliga|22|2027-02-20 15:30|Bayern München|Augsburg
+bundesliga|22|2027-02-20 15:30|Elversberg|Union Berlin
+bundesliga|22|2027-02-20 15:30|VfB Stuttgart|Paderborn
+bundesliga|22|2027-02-20 15:30|Werder Bremen|Borussia Dortmund
+bundesliga|22|2027-02-20 18:30|Eintracht Frankfurt|RB Leipzig
+bundesliga|22|2027-02-21 15:30|Mönchengladbach|Köln
+bundesliga|22|2027-02-21 17:30|Hamburger SV|Hoffenheim
+bundesliga|22|2027-02-21 19:30|Bayer Leverkusen|Mainz 05
+laliga|20|2027-01-15 21:00|Levante|Espanyol
+laliga|20|2027-01-16 14:00|Villarreal|Alavés
+laliga|20|2027-01-16 16:15|Atlético Madrid|Real Sociedad
+laliga|20|2027-01-16 18:30|Real Betis|Deportivo La Coruña
+laliga|20|2027-01-16 21:00|Málaga|Real Madrid
+laliga|20|2027-01-17 14:00|Getafe|Athletic Club
+laliga|20|2027-01-17 16:15|Barcelona|Elche
+laliga|20|2027-01-17 18:30|Rayo Vallecano|Sevilla
+laliga|20|2027-01-17 21:00|Celta de Vigo|Valencia
+laliga|20|2027-01-18 21:00|Racing Santander|Osasuna
